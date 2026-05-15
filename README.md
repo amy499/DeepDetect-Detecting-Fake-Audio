@@ -107,4 +107,3 @@ This project is open-source. Please ensure you comply with the license terms of 
 
 -----
 
-*Created for the Deep Detect Challenge.*
